@@ -1,6 +1,6 @@
-Example of ADA_contexts.json:
+### Example of ADA_contexts.json:
 
-```json
+```javascript
 [
   {
     "annotation": "full string of annotation",
@@ -17,9 +17,25 @@ Example of ADA_contexts.json:
           ]
         }
       ],
-      "parent": [],
-      "child": []
+      "others": []
     }
   }
 ]
+```
+
+### Example of SWTG_map.json:
+
+```javascript
+{
+  "annotations": [
+    {
+      "name":"Autowired",
+      "insertionPoints": ["PROPERTY", "METHOD"]
+    },
+    {
+      "name": "RequestMapping",
+      "insertionPoints": ["CLASS", "METHOD"]
+    }
+  ]
+}
 ```
