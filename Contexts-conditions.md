@@ -85,6 +85,37 @@
 }
 ```
 
+### Example of RPAT_map.json:
+
+```javascript
+{
+  "annotations": [
+    {
+      "name": "RequestMapping",
+      "attributes": [
+        {
+          "name": "value",
+          "replacements": [
+            {
+              "name": "method",
+              "value": "GET"
+            }
+          ]
+        },
+        {
+          "name": "",
+          "replacements": [
+            {
+              "name": "headers",
+              "value": "{\"key1=2\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
 
 ### Example of import_map.json:
 
