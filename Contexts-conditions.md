@@ -1,26 +1,20 @@
 ### Example of ADA_contexts.json:
 
 ```javascript
-[
-  {
-    "annotation": "full string of annotation",
-    "conditions": {
-      "target": [
+{
+  "annotations": [
+    {
+      "name": "@RequestMapping(\"foo/ada\")",
+      "conditions": [
         {
+          "isTarget": "true",
           "contextType": "METHOD",
-          "type": "void",
-          "accessModifier": "public",
-          "annotations": ["full string"],
-          "params": [
-            {"type": "int", "annotations": ["full string", "full string"]},
-            {"type": "String"}
-          ]
+          "return": "String"
         }
-      ],
-      "others": []
+      ]
     }
-  }
-]
+  ]
+}
 ```
 
 ### Example of RPA_map.json:
