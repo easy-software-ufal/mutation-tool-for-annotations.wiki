@@ -1,1 +1,1 @@
-## Json Configuration
+## Configuration
