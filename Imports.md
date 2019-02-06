@@ -1,4 +1,4 @@
-### Example of import_map.json:
+#### Example of import_map.json:
 
 ```javascript
 {
@@ -22,3 +22,9 @@
   ]
 }
 ```
+
+#### Fields:
+
+**name**: Name of the annotation, whats means the annotation string without the `@` symbol and parenthesis. Example: for `@RequestMapping("foo")` annotation, the name is *RequestMapping*
+
+**import**: The package of the annotation, with his name at the end.
