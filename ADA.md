@@ -1,4 +1,4 @@
-### Example of ADA_contexts.json:
+#### Example of ADA_contexts.json:
 
 ```javascript
 {
@@ -16,3 +16,19 @@
   ]
 }
 ```
+
+#### Fields
+
+[root]
+
+**annotations**: List of annotations.
+
+[each annotation]
+
+**name**: Name of the annotation.
+
+**conditions**: List of conditions to insert that annotation.
+
+[each condition]
+
+**isTarget**: 
