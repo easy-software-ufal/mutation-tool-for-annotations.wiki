@@ -24,3 +24,23 @@
   ]
 }
 ```
+
+#### Fields
+
+[root]
+
+**annotations**: List of annotations.
+
+[each annotation]
+
+**name**: Name of the annotation.
+
+**attributes**: List of attributes.
+
+[each attribute]
+
+**name**: Name of the attribute.
+
+**value**: Value of the attribute.
+
+**asSingle**: If the attribute can be placed only with value. Can be "true" or "false". Example: instead *age = 5*, maybe the attribute age can be placed as *5*. Optional.
