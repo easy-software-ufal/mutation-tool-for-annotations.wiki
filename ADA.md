@@ -31,4 +31,11 @@
 
 [each condition]
 
-**isTarget**: 
+**isTarget**: set if this condition affects the target who will receive the annotation.
+
+**contextType**: set the contextType of the current target. Can be: CLASS, METHOD, FIELD, PARAMETER.
+
+**return**: set return type. Can be any type of Java language. Examples: int, String, String[], float, etc. Only for methods.
+
+**type**: set type. Can be any type of Java language. Examples: int, String, String[], float, etc. Only for Parameters and Fields.
+
